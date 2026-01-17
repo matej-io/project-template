@@ -1,0 +1,17 @@
+{
+	"name": "project-utils",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"type": "module",
+	"exports": {
+		"./*": "./src/*.ts"
+	},
+	"dependencies": {},
+	"devDependencies": {
+		"eslint": "^9.21.0"
+	},
+	"files": [
+		"src/"
+	]
+}

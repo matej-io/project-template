@@ -1,0 +1,9 @@
+{
+	"watch": ["ts"],
+	"ext": "ts",
+	"ignore": ["ts_gen/**"],
+	"exec": "true",
+	"events": {
+		"restart": "./watch.sh $FILENAME"
+	}
+}

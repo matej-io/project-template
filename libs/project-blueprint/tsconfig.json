@@ -1,0 +1,11 @@
+{
+	"extends": "../../tsconfig.base.json",
+	"compilerOptions": {
+		"rootDir": "./ts_gen",
+		"outDir": "./ts_dist",
+		"declarationDir": "./ts_dist",
+		"tsBuildInfoFile": "ts_dist/tsconfig.tsbuildinfo"
+	},
+	"include": ["ts_gen/**/*.ts"],
+	"exclude": ["node_modules", "ts_dist"]
+}

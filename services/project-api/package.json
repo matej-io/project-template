@@ -1,0 +1,37 @@
+{
+	"name": "project-api",
+	"description": "Project API",
+	"version": "1.0.0",
+	"main": "dist/server.js",
+	"module": "dist/server.js",
+	"types": "dist/index.d.ts",
+	"type": "module",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts"
+		}
+	},
+	"scripts": {
+		"build": "rm -rf dist && node esbuild.config.js",
+		"typecheck": "tsc --noEmit",
+		"lint": "eslint src --ext .ts",
+		"dev:build": "node esbuild.config.js",
+		"dev": "nodemon"
+	},
+	"dependencies": {
+		"@fastify/cors": "^11.0.0",
+		"@fastify/websocket": "^11.0.2",
+		"easy-rpc": "workspace:*",
+		"fastify": "^5.2.1",
+		"mysql2": "^3.16.0",
+		"pino-pretty": "^13.0.0"
+	},
+	"files": [
+		"dist"
+	],
+	"devDependencies": {
+		"@types/ws": "^8.5.13",
+		"eslint": "^9.21.0",
+		"typescript": "5.8.3"
+	}
+}
