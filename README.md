@@ -17,13 +17,6 @@ This is a template monorepo structure for starting new projects.
 3. Install dependencies: `pnpm install`
 4. Start developing!
 
-## Files to Create Manually
-
-The following `.gitignore` files need to be created manually (with a dot prefix):
-
-1. `template/.gitignore` - Root gitignore
-2. `template/libs/project-blueprint/.gitignore` - Blueprint library gitignore
-
 ## Notes
 
 - The rename script will replace all "project" references with your project name
